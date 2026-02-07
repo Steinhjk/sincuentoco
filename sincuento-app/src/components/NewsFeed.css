@@ -1,0 +1,25 @@
+.news-feed {
+    flex: 1;
+}
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.feed-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
