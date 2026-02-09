@@ -1,5 +1,5 @@
-import React from 'react';
 import NewsCard from './NewsCard';
+import AnimateIn from './AnimateIn';
 import { newsData } from '../data/mockData';
 import './NewsFeed.css';
 
@@ -7,12 +7,14 @@ const NewsFeed = () => {
     return (
         <div className="news-feed">
             <div className="section-header">
-                <h2>Información Objetiva</h2>
-                <p>Análisis de sesgo mediático en las noticias más relevantes de Colombia.</p>
+                <h2>Informacion Objetiva</h2>
+                <p>Analisis de sesgo mediatico en las noticias mas relevantes de Colombia.</p>
             </div>
             <div className="feed-container">
                 {newsData.map(story => (
-                    <NewsCard key={story.id} story={story} />
+                    <AnimateIn key={story.id}>
+                        <NewsCard story={story} />
+                    </AnimateIn>
                 ))}
             </div>
         </div>

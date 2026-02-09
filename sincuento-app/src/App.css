@@ -1,11 +1,10 @@
-/* Cleared for custom design system */
 .main-content {
   flex: 1;
 }
 
 footer {
-  background-color: var(--primary);
-  color: white;
+  background-color: var(--hero-from);
+  color: #e0e0e0;
   padding: 40px 20px;
   text-align: center;
   margin-top: auto;
@@ -21,6 +20,7 @@ footer {
   font-weight: 800;
   margin-bottom: 20px;
   display: block;
+  color: #e0e0e0;
 }
 
 .footer-logo span {
@@ -30,4 +30,25 @@ footer {
 .footer-copy {
   font-size: 0.8rem;
   opacity: 0.7;
+}
+
+/* Page loader for Suspense */
+.page-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40vh;
+}
+
+.loader-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
 }

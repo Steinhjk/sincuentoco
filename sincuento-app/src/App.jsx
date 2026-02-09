@@ -1,34 +1,53 @@
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { lazy, Suspense } from 'react';
+import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Home from './pages/Home';
-import Trending from './pages/Trending';
-import Categories from './pages/Categories';
-import About from './pages/About';
+import ErrorBoundary from './components/ErrorBoundary';
 import './App.css';
+
+const Home = lazy(() => import('./pages/Home'));
+const Trending = lazy(() => import('./pages/Trending'));
+const Categories = lazy(() => import('./pages/Categories'));
+const About = lazy(() => import('./pages/About'));
+const NewsDetail = lazy(() => import('./pages/NewsDetail'));
+const SearchResults = lazy(() => import('./pages/SearchResults'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+
+const PageLoader = () => (
+    <div className="page-loader">
+        <div className="loader-spinner" />
+    </div>
+);
 
 function App() {
   return (
     <Router>
-      <div className="App">
-        <Navbar />
-        <main className="main-content">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/tendencias" element={<Trending />} />
-            <Route path="/categorias" element={<Categories />} />
-            <Route path="/sobre-nosotros" element={<About />} />
-          </Routes>
-        </main>
-        <footer>
-          <div className="footer-container">
-            <a href="/" className="footer-logo">Sincuento<span>.co</span></a>
-            <p className="footer-copy">
-              &copy; {new Date().getFullYear()} Sincuento.co - Información Objetiva para Colombia.
-            </p>
-          </div>
-        </footer>
-      </div>
+      <ErrorBoundary>
+        <div className="App">
+          <a href="#main-content" className="skip-link">Ir al contenido principal</a>
+          <Navbar />
+          <main id="main-content" className="main-content">
+            <Suspense fallback={<PageLoader />}>
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/tendencias" element={<Trending />} />
+                <Route path="/categorias" element={<Categories />} />
+                <Route path="/sobre-nosotros" element={<About />} />
+                <Route path="/noticia/:id" element={<NewsDetail />} />
+                <Route path="/buscar" element={<SearchResults />} />
+                <Route path="*" element={<NotFound />} />
+              </Routes>
+            </Suspense>
+          </main>
+          <footer>
+            <div className="footer-container">
+              <Link to="/" className="footer-logo">Sincuento<span>.co</span></Link>
+              <p className="footer-copy">
+                &copy; {new Date().getFullYear()} Sincuento.co - Informacion Objetiva para Colombia.
+              </p>
+            </div>
+          </footer>
+        </div>
+      </ErrorBoundary>
     </Router>
   );
 }

@@ -1,35 +1,39 @@
-import React from 'react';
 import NewsFeed from '../components/NewsFeed';
 import Sidebar from '../components/Sidebar';
+import MobileSidebar from '../components/MobileSidebar';
+import AnimateIn from '../components/AnimateIn';
+import HeroSlider from '../components/HeroSlider';
 import './Home.css';
 
 const Home = () => {
     return (
         <div className="home-page">
             <section className="hero">
+                <HeroSlider />
                 <div className="hero-content">
-                    <h1>Ve todas las perspectivas. <span>Decide tú mismo.</span></h1>
+                    <h1>Ve todas las perspectivas. <span>Decide tu mismo.</span></h1>
                     <p>
-                        Sincuento.co reúne noticias de múltiples fuentes colombianas para mostrarte
-                        cómo se cubre cada historia desde diferentes ángulos políticos.
-                        Transparencia mediática al alcance de todos.
+                        Sincuento.co reune noticias de multiples fuentes colombianas para mostrarte
+                        como se cubre cada historia desde diferentes angulos politicos.
+                        Transparencia mediatica al alcance de todos.
                     </p>
                     <div className="hero-stats">
-                        <div className="stat">
+                        <AnimateIn delay={1}><div className="stat">
                             <span className="stat-number">20+</span>
                             <span className="stat-label">Fuentes analizadas</span>
-                        </div>
-                        <div className="stat">
+                        </div></AnimateIn>
+                        <AnimateIn delay={2}><div className="stat">
                             <span className="stat-number">100%</span>
                             <span className="stat-label">Transparencia</span>
-                        </div>
-                        <div className="stat">
+                        </div></AnimateIn>
+                        <AnimateIn delay={3}><div className="stat">
                             <span className="stat-number">0</span>
                             <span className="stat-label">Publicidad oculta</span>
-                        </div>
+                        </div></AnimateIn>
                     </div>
                 </div>
             </section>
+            <MobileSidebar />
             <div className="home-content">
                 <NewsFeed />
                 <Sidebar />

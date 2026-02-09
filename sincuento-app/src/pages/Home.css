@@ -3,12 +3,17 @@
 }
 
 .hero {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    position: relative;
     color: white;
-    padding: 60px 20px;
+    padding: 80px 20px;
+    overflow: hidden;
+    /* Background handled by HeroSlider */
+    background-color: var(--primary);
 }
 
 .hero-content {
+    position: relative;
+    z-index: 2;
     max-width: 900px;
     margin: 0 auto;
     text-align: center;
@@ -22,7 +27,9 @@
 }
 
 .hero h1 span {
-    color: var(--accent);
+    color: #000000;
+    /* User requested black */
+    /* Removed text-shadow as requested */
 }
 
 .hero p {
@@ -49,7 +56,8 @@
 .stat-number {
     font-size: 2rem;
     font-weight: 800;
-    color: var(--accent);
+    color: var(--primary);
+    /* Changed from accent (yellow) to primary (black) */
 }
 
 .stat-label {

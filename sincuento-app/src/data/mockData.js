@@ -3,6 +3,12 @@ export const newsData = [
         id: 1,
         title: "Calendario electoral 2026: Registraduría define fechas clave para Congreso y Presidencia",
         summary: "La Registraduría Nacional presentó el calendario para las elecciones de 2026. La votación de colombianos en el exterior será del 2 al 8 de marzo, y la primera vuelta presidencial el 31 de mayo.",
+        body: [
+            "La Registraduría Nacional del Estado Civil publicó la Resolución 001 de 2026, en la que define las fechas clave del calendario electoral para las elecciones legislativas y presidenciales. Según el documento, los colombianos residentes en el exterior podrán ejercer su derecho al voto entre el 2 y el 8 de marzo, mientras que la jornada electoral en territorio nacional para elegir Congreso se realizará el 15 de marzo.",
+            "Para la primera vuelta presidencial, la fecha programada es el 31 de mayo, con una eventual segunda vuelta el 22 de junio. La Registraduría informó que ya comenzó el proceso de actualización del censo electoral, que incluye la verificación biométrica de más de 39 millones de ciudadanos habilitados para votar.",
+            "El registrador Alexander Vega destacó la implementación de nuevas medidas tecnológicas para garantizar la transparencia del proceso, incluyendo auditorías al software de escrutinio y la publicación en tiempo real de resultados por mesa. Estas medidas responden a las recomendaciones hechas por la Misión de Observación Electoral (MOE) tras las elecciones de 2022.",
+            "Analistas políticos señalan que la definición temprana del calendario es positiva para la preparación logística, especialmente en zonas rurales donde la infraestructura electoral presenta mayores desafíos. Sin embargo, organizaciones de la sociedad civil piden que se refuercen las garantías de seguridad para votantes y candidatos en regiones afectadas por el conflicto armado."
+        ],
         image: "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=2070&auto=format&fit=crop",
         category: "Política",
         bias: 0.0,
@@ -18,6 +24,11 @@ export const newsData = [
         id: 2,
         title: "Entidades de control piden al CNE definir reglas para consultas del 8 de marzo",
         summary: "La Registraduría, Procuraduría y Contraloría solicitaron al Consejo Nacional Electoral certeza jurídica sobre las reglas de participación en las consultas populares.",
+        body: [
+            "En un comunicado conjunto sin precedentes, la Registraduría Nacional, la Procuraduría General y la Contraloría General de la República solicitaron al Consejo Nacional Electoral (CNE) que defina con urgencia las reglas aplicables a las consultas populares programadas para el 8 de marzo de 2026.",
+            "Las tres entidades advierten que la ausencia de un marco regulatorio claro podría generar confusión entre los votantes y comprometer la legitimidad del proceso. Entre los puntos que requieren definición están: el umbral de participación necesario para que los resultados sean vinculantes, las reglas de financiación de campañas asociadas a las consultas, y los mecanismos de control sobre la propaganda electoral.",
+            "El CNE, por su parte, indicó que está trabajando en una resolución que será publicada a más tardar el 15 de febrero. Sin embargo, sectores de la oposición consideran que el plazo es insuficiente para una adecuada socialización de las reglas entre partidos y ciudadanía."
+        ],
         image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop",
         category: "Política",
         bias: 0.1,
@@ -63,6 +74,12 @@ export const newsData = [
         id: 5,
         title: "Ecuador impone aranceles del 30% a productos colombianos: ¿Guerra comercial en ciernes?",
         summary: "La decisión de Ecuador de imponer una 'tasa de seguridad' generó una respuesta recíproca de Colombia, elevando las tensiones comerciales entre ambos países.",
+        body: [
+            "El gobierno de Ecuador anunció la imposición de una 'tasa de seguridad' del 30% sobre una amplia gama de productos importados desde Colombia, incluyendo alimentos procesados, textiles y productos químicos. La medida, justificada por Quito como necesaria para financiar el combate al crimen organizado, afecta a exportaciones colombianas valoradas en aproximadamente USD 800 millones anuales.",
+            "La respuesta del gobierno colombiano fue inmediata. El Ministerio de Comercio anunció aranceles recíprocos sobre productos ecuatorianos y convocó a una revisión del acuerdo comercial bilateral. La Cancillería citó al embajador de Ecuador para expresar 'profunda preocupación' por lo que calificó como una medida unilateral que viola los compromisos de la Comunidad Andina de Naciones (CAN).",
+            "Los gremios empresariales colombianos, especialmente la ANDI y Fenalco, advierten que la escalada arancelaria podría afectar gravemente a las pymes exportadoras de la frontera sur, particularmente en Nariño y Putumayo. Según estimaciones del sector privado, más de 15,000 empleos directos dependen del comercio bilateral.",
+            "Analistas internacionales señalan que la tensión comercial se enmarca en un contexto regional más amplio, donde varios países sudamericanos están adoptando medidas proteccionistas ante la desaceleración económica global. La CAN ha convocado una reunión extraordinaria para mediar en el conflicto."
+        ],
         image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=2070&auto=format&fit=crop",
         category: "Economía",
         bias: 0.15,
@@ -108,6 +125,11 @@ export const newsData = [
         id: 8,
         title: "Dólar cierra en $3,637.88: Tendencia a la baja en enero por cifras de inflación en EE.UU.",
         summary: "La TRM muestra una tendencia decreciente influenciada por las cifras de inflación estadounidense y las tensiones geopolíticas globales.",
+        body: [
+            "La Tasa Representativa del Mercado (TRM) cerró la jornada en $3,637.88, acumulando una caída del 2.3% en lo que va de enero de 2026. Operadores del mercado atribuyen la tendencia a la baja a los datos de inflación de Estados Unidos publicados por el Bureau of Labor Statistics, que mostraron una desaceleración mayor a la esperada.",
+            "Los datos de inflación estadounidense refuerzan las expectativas de que la Reserva Federal podría mantener o incluso reducir las tasas de interés en su próxima reunión, lo que debilita al dólar frente a monedas emergentes. El peso colombiano se ha beneficiado de este escenario, junto con la mejora en los precios del petróleo que han superado los USD 78 por barril.",
+            "El Banco de la República, por su parte, mantiene una postura prudente. En su más reciente comunicado, la junta directiva indicó que continuará monitoreando la evolución de la inflación local antes de tomar decisiones sobre la tasa de intervención, actualmente en 9.5%. Los analistas del sector financiero prevén que el dólar podría ubicarse entre $3,500 y $3,700 durante el primer trimestre."
+        ],
         image: "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?q=80&w=2071&auto=format&fit=crop",
         category: "Economía",
         bias: 0.0,
@@ -183,6 +205,12 @@ export const newsData = [
         id: 13,
         title: "Petro propone diálogo nacional ante crisis de seguridad en el Cauca",
         summary: "El presidente convocó a una mesa de diálogo con comunidades indígenas y actores sociales tras el aumento de la violencia en la región.",
+        body: [
+            "El presidente Gustavo Petro anunció la convocatoria de una mesa de diálogo nacional para abordar la crisis de seguridad en el departamento del Cauca, donde en las últimas semanas se han registrado al menos 15 asesinatos de líderes sociales y un incremento en los enfrentamientos entre grupos armados ilegales.",
+            "La mesa incluirá representantes de las comunidades indígenas del CRIC (Consejo Regional Indígena del Cauca), organizaciones campesinas, la Defensoría del Pueblo, el Ejército Nacional y delegados del gobierno departamental. Las sesiones iniciarán en Popayán la próxima semana.",
+            "Las comunidades indígenas han exigido como condición previa el retiro de grupos armados de sus territorios ancestrales y la implementación efectiva de los acuerdos de paz en materia de sustitución de cultivos ilícitos. El CRIC denunció que al menos 3,000 familias han sido desplazadas en el norte del Cauca en lo que va del año.",
+            "Sectores de la oposición cuestionan la efectividad de la estrategia de diálogo, argumentando que se necesita una mayor presencia militar en la región. El senador Miguel Uribe calificó la propuesta como 'insuficiente ante la magnitud de la crisis humanitaria'."
+        ],
         image: "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=2070&auto=format&fit=crop",
         category: "Seguridad",
         bias: -0.35,

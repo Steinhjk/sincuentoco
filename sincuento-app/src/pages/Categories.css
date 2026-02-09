@@ -13,17 +13,54 @@
 
 .category-card {
     background: var(--bg-card);
+    border: 2px solid transparent;
     border-radius: 16px;
     padding: 24px;
     text-align: center;
     box-shadow: var(--shadow-sm);
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
     cursor: pointer;
+    font-family: inherit;
+    color: inherit;
 }
 
 .category-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-md);
+}
+
+.category-card.active {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+/* Filtered results */
+.category-results {
+    margin-top: 40px;
+}
+
+.category-results-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.category-results-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.category-results-count {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.category-results-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 .category-icon {

@@ -1,9 +1,8 @@
-import React from 'react';
+import { Link } from 'react-router-dom';
 import './NewsCard.css';
 
 const NewsCard = ({ story }) => {
     const getBiasPosition = (bias) => {
-        // bias is -1 to 1. Map to 0% to 100%
         return ((bias + 1) / 2) * 100;
     };
 
@@ -14,33 +13,43 @@ const NewsCard = ({ story }) => {
     };
 
     return (
-        <div className="news-card">
-            <div className="news-card-image">
-                <img src={story.image} alt={story.title} />
-                <span className="news-card-category-badge">{story.category}</span>
-            </div>
-            <div className="news-card-content">
-                <div className="news-card-header">
-                    <span className="news-card-time">{story.timestamp}</span>
-                    {story.factuality && (
-                        <span
-                            className="news-card-factuality"
-                            style={{ backgroundColor: getFactualityColor(story.factuality) }}
-                        >
-                            {Math.round(story.factuality * 100)}% Factual
-                        </span>
-                    )}
+        <article className="news-card">
+            <Link to={`/noticia/${story.id}`} className="news-card-link">
+                <div className="news-card-image">
+                    <img
+                        src={story.image}
+                        alt={story.title}
+                        loading="lazy"
+                        width="600"
+                        height="400"
+                    />
+                    <span className="news-card-category-badge">{story.category}</span>
                 </div>
-                <h2 className="news-card-title">{story.title}</h2>
-                <p className="news-card-summary">{story.summary}</p>
+                <div className="news-card-content">
+                    <div className="news-card-header">
+                        <span className="news-card-time">{story.timestamp}</span>
+                        {story.factuality && (
+                            <span
+                                className="news-card-factuality"
+                                style={{ backgroundColor: getFactualityColor(story.factuality) }}
+                            >
+                                {Math.round(story.factuality * 100)}% Factual
+                            </span>
+                        )}
+                    </div>
+                    <h2 className="news-card-title">{story.title}</h2>
+                    <p className="news-card-summary">{story.summary}</p>
+                </div>
+            </Link>
 
-                <div className="news-card-bias-section">
+            <div className="news-card-footer">
+                <div className="news-card-bias-section" aria-label={`Sesgo: ${story.bias > 0.2 ? 'Derecha' : story.bias < -0.2 ? 'Izquierda' : 'Objetiva'}`}>
                     <div className="bias-label">
                         <span>Izquierda</span>
                         <span>Objetiva</span>
                         <span>Derecha</span>
                     </div>
-                    <div className="bias-track">
+                    <div className="bias-track" role="meter" aria-valuemin={-1} aria-valuemax={1} aria-valuenow={story.bias}>
                         <div
                             className="bias-indicator"
                             style={{ left: `${getBiasPosition(story.bias)}%` }}
@@ -57,7 +66,7 @@ const NewsCard = ({ story }) => {
                     ))}
                 </div>
             </div>
-        </div>
+        </article>
     );
 };
 

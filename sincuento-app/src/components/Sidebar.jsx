@@ -1,25 +1,28 @@
-import React from 'react';
+import { Link } from 'react-router-dom';
 import { trendingTopics } from '../data/mockData';
+import { TrendingUp, PieChart, EyeOff } from 'lucide-react';
 import './Sidebar.css';
 
 const Sidebar = () => {
     return (
         <aside className="sidebar">
             <div className="sidebar-section">
-                <h3>🔥 Tendencias</h3>
+                <h3><TrendingUp size={20} className="section-icon" /> Tendencias</h3>
                 <ul className="trending-list">
                     {trendingTopics.map((topic, index) => (
                         <li key={topic.id}>
-                            <span className="trend-rank">#{index + 1}</span>
-                            <span className="trend-name">{topic.name}</span>
-                            <span className="trend-count">{topic.articles}</span>
+                            <Link to={`/buscar?q=${encodeURIComponent(topic.name)}`} className="trend-link">
+                                <span className="trend-rank">#{index + 1}</span>
+                                <span className="trend-name">{topic.name}</span>
+                                <span className="trend-count">{topic.articles}</span>
+                            </Link>
                         </li>
                     ))}
                 </ul>
             </div>
 
             <div className="sidebar-section">
-                <h3>📊 Tu Dieta Informativa</h3>
+                <h3><PieChart size={20} className="section-icon" /> Tu Dieta Informativa</h3>
                 <div className="bias-summary">
                     <p className="bias-message">
                         Próximamente podrás analizar tu sesgo de lectura personal.
@@ -28,7 +31,7 @@ const Sidebar = () => {
             </div>
 
             <div className="sidebar-section">
-                <h3>🔍 Puntos Ciegos</h3>
+                <h3><EyeOff size={20} className="section-icon" /> Puntos Ciegos</h3>
                 <p className="blindspot-message">
                     Noticias que están siendo ignoradas por algunos sectores del espectro político.
                 </p>
